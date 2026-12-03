@@ -18,8 +18,9 @@ def play_room():
         print("1. Check the door")
         print("2. Look under the table")
         print("3. Look at the window")
+        print("just choose one of these three numbers ")
 
-        choice = input("Choose 1, 2, or 3: ")
+        choice = input(" 1, 2, or 3: ")
 
         if choice == "1":
             if has_key:
